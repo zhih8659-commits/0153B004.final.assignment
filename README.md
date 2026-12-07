@@ -70,7 +70,7 @@ importances.plot(kind='barh', color='teal')
 透過這次的期末專案，我學會了如何將政府與公民科學家的開放生物資料，轉化為有意義的數據故事。我實際練習了用 `pandas` 清理真實世界的雜亂數據、在 Google Colab 中運行基礎機器學習模型，並學會使用 Markdown 語法在 GitHub 上整理出結構完整的專案頁面。最重要的是，我體會到程式設計不只是寫出冷冰冰的邏輯，更能用來關注並守護家鄉的生態環境。
 
 ## Notebook（完整程式碼筆記本）
-- 點此檢視我的完整 Colab / Jupyter 分析程式碼：[My Colab/Jupyter Notebook](notebook/project.ipynb)
+- 點此檢視我的完整 Colab / Jupyter 分析程式碼：[My Colab/Jupyter Notebook](人工智慧期末作業/notebook/0153B014期末作業.ipynb)
 
 ## Project Demo Video（專案展示影片）
 - 點此觀看我的螢幕錄影與程式碼講解影片：[Project Demonstration Video](video/project_demo.mp4)
