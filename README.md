@@ -1,7 +1,5 @@
 # 基隆地區野生動物路殺熱點分析與地形環境關聯之研究
-**Hotspot Analysis and Topographical Correlation of Wildlife Roadkill in Keelung**
 
-👉 **[點此開啟基隆野生動物路殺互動式地圖 (Interactive Map)](keelung_roadkill_map.html)**
 
 ## About Me（關於我）
 大家好！我是一名對生物多樣性、環境保育與數據分析充滿興趣的大一學生。因為平時生活在基隆，對這裡獨特「靠山面海」的地理環境印象深刻，也好奇人類的道路開發如何影響周邊野生動物的生存。希望透過這次的期末專題，學習用 Python 挖掘公開數據背後的故事，為在地生態保育盡一份心力。
