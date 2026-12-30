@@ -73,4 +73,4 @@ importances.plot(kind='barh', color='teal')
 - 點此檢視我的完整 Colab / Jupyter 分析程式碼：[My Colab/Jupyter Notebook](人工智慧期末作業/notebook/0153B014期末作業.ipynb)
 
 ## Project Demo Video（專案展示影片）
-- 點此觀看我的螢幕錄影與程式碼講解影片：[Project Demonstration Video]([video/project_demo.mp4](https://github.com/zhih8659-commits/0153B004.final.assignment/blob/main/%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%E6%9C%9F%E6%9C%AB%E4%BD%9C%E6%A5%AD/video/%E9%9F%B3%E6%AA%94.mp4))
+- 點此觀看我的螢幕錄影與程式碼講解影片：[Project Demonstration Video](人工智慧期末作業/video)
